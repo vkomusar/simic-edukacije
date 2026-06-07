@@ -1,0 +1,20 @@
+DEMO — Planet Učenja (statični prikaz)
+=======================================
+
+Ovo je samo VIZUALNI prikaz stranice (kako izgleda). Forme i admin
+ovdje ne rade — za to služi puna PHP verzija (edukacije.zip).
+
+KAKO POKAZATI:
+
+A) Najbrže — lokalno
+   Dvoklik na "index.html". Otvara se u pregledniku, klikaj po izborniku.
+
+B) Online link (za poslati nekome) — Vercel, bez koda i bez naloga za build:
+   1. Idi na https://vercel.com/new
+   2. Povuci (drag & drop) cijeli "demo" folder u prozor
+   3. Dobiješ javni link u par sekundi (npr. planet-ucenja.vercel.app)
+
+   Isto radi i na Netlify: https://app.netlify.com/drop (samo povuci folder).
+
+Napomena: ovo je statični HTML, pa se savršeno uklapa u Vercel/Netlify.
+Puna stranica s bazom i adminom ide na običan PHP+MySQL hosting (vidi README.md).
